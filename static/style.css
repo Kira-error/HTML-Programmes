@@ -1,0 +1,52 @@
+body{
+    background-color:black;
+    background-image: 
+          radial-gradient(circle at 29% 29%, rgba(209, 28, 52, 0.842), transparent 40%),
+          radial-gradient(circle at 79% 79%, rgba(135, 5, 167, 0.89), transparent 45%);
+         color:rgb(230, 240, 248);
+}
+h1, h2{
+    font-family: "Cincel", Serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+a link {
+    color: rgb(60, 60, 138);
+}
+a:visited{
+    color: rgb(136, 63, 196);
+}
+a:hover{
+    color: rgb(153, 7, 56);
+}
+section{
+    height: 65vh;
+}
+.login-card{
+    width: 100%;
+    max-width:400%;
+    padding: 42px 48px;
+    text-align: center;
+}
+.glass-input{
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(0,0,0,0.4);
+    border: 1px solid rgba(225,225,255,0.18);
+    color: whitesmoke;
+    font-size: 1rem;
+    text-align:center;
+    letter-spacing: 4px;
+    outline: None;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    margin-bottom: 18px;
+}
+.glass-btn{
+    width: 100%;
+    padding: 13px;
+    border: 1px solid rgba(225,225,225,0.4);
+    border-radius: 12px;
+    letter-spacing: 4px;
+    color: white;
+}
