@@ -71,3 +71,23 @@ section{
     border-radius: 20px;
     box-shadow: 0 20px 60px rgba(0,0,0,0.7);
 }
+.audio-class{
+    position:fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    padding: 9px;
+    opacity: 9;
+    background: rgba(225,225,225,0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(225,225,225,0.3);
+    border-radius: 17px;
+    box-shadow: 0 19px 67px rgba(0,0,0,0.7);
+}
+.audio-class iframe{
+    border:None;
+    display: block;
+    border-radius: 11px;
+}
+
+
