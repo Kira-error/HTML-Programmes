@@ -24,8 +24,8 @@ section{
     height: 65vh;
 }
 .login-card{
-    width: 100%;
-    max-width:400%;
+    width: 90%;
+    max-width:400px;
     padding: 42px 48px;
     text-align: center;
 }
@@ -56,4 +56,18 @@ section{
     align-items:center;min-height:100vh;
     background-size:100% 100%;
     background-repeat: no-repeat;
+}
+.crimson-crest-class{
+    width:30%;
+    height:30%;
+    object-fit:cover;
+    border-radius: 50%;
+    border-top: 1px solid rgba(225,225,225, 0.5);
+    margin-bottom: 16px;
+}
+.glass-panel{
+    background: solid rgba(124, 24, 138, 0.6);
+    border: 1px solid rgba(225,225,225,0.1);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.7);
 }

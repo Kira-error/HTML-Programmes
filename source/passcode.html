@@ -5,9 +5,11 @@
         <meta content="width=device-width, initial scale=0.1">
         <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
         <title> Tales Of The Forgotten</title>
+        <link rel="icon" href="{{ url_for('static', filename='crimsoncrest.jpg')}}" class=".crimson-crest-class">
     </head>
     <body class="center-screen">
         <div class="glass-panel login-card">
+            <img src="{{ url_for('static', filename='crimsoncrest.jpg')}}" class="crimson-crest-class">
             <h1>Tales Of The Forgotten</h1>
             <p class="subtitle"> Enter Passcode to continue</p>
             {% if error %}
