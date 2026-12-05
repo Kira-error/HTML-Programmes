@@ -89,5 +89,18 @@ section{
     display: block;
     border-radius: 11px;
 }
+.yvideo-class{
+    position:fixed;
+    z-index: axis 100;
+    border:none;
+    display: block;
+    padding: 8px 6px;
+    background: rgba(225,225,225,0.7);
+    backdrop-filter: blur(16px);
+    opacity:8;
+    border: 1px solid rgba(225,235,225,0.4);
+    border-radius: 24px;
+    box-shadow: 0 13px 30px  rgba(0,0,0,0.4);
+}
 
 
