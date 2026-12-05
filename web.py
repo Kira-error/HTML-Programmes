@@ -16,7 +16,7 @@ def enter():
             session["user"]= "Kira"
             return redirect("/")
         else:
-            error="Invalid username or password"
+            error="Invalid passcode"
     return render_template("passcode.html", error=error)
 @app.route("/logout")
 def logout():
