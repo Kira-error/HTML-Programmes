@@ -67,15 +67,30 @@ section{
 }
 .glass-panel{
     background: solid rgba(124, 24, 138, 0.6);
-    border: 1px solid rgba(225,225,225,0.1);
+    border: 1px solid rgba(225,225,225,0.14);
     border-radius: 20px;
     box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+    transition: all 0.3s ease;
+}
+.glass-panel:hover,
+.glass-panel:active,
+.glass-panel:focus-within{
+    border-color: rgba(225,225,225.65);
+    transform: TranslateY(-3px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.9)
+}
+@media(hover:none){
+    .glass-input.inview{
+        border-color: rgba(225,225,225.65);
+    transform: TranslateY(-3px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.9)
+    }
 }
 .audio-class{
     position:fixed;
     top: 20px;
     right: 20px;
-    z-index: 100;
+    z-index:0;
     padding: 9px;
     opacity: 9;
     background: rgba(225,225,225,0.7);
