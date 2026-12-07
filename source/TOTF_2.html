@@ -1,75 +1,89 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
-        <title> Tales Of The Forgotten</title>
-        <link rel="icon" href="{{ url_for('static', filename='crimsoncrest.jpg')}}">
-    </head>
-    <body><div class="glass-panel"> <img type="logo" height="2%" width="2%" src="{{ url_for('static' , filename='crimsoncrest.jpg')}}" style="border-radius: 50%; padding: 6px">
-        Welcome back, {{user}}! |<a href="/logout"> Log Out</a> </div>
-       <hr>
-        <section>
-         <div class="glass-panel" tabindex="0">
-        <h1> Tales Of The Forgotten</h1> 
-        <p> <i>Tales Of The Forgotten</i> is a <u> dark fantasy</u> light novel based around concepts of destiny, power, fate and magic. Here, we will talk about its Plot, Plot Twist, Characters, World and pricing.</p>
-        <nav>
-        <ul>
-            <li><a href= "#Plot"> Plot</a></li>
-            <li><a href="#Plot Twist"> Plot Twist</a></li>
-            <li><a href="#Characters"> Characters</a></li>
-            <li><a href="#World"> World</a></li>
-            <li><a href="#Pricing"> Prcing</a></li>
-        </ul>
-        </nav>
-            
-        </section></div>
-    <hr>
-        <section id="Plot">
-            <div class="glass-panel" tabindex="0">
-            <h2> Plot</h2>
-            <p> The basic plot of LN <i> Tales Of The Forgotten</i> is that in this world, over a thousand years ago, The Great Battle of Alzeimer took place between humans, demons, angels and devils. In that devastating battle The Great Hero, The Light Bringer Angel and The Arch Devil died and reincarnated on Earth. Now The Great Hero kills The Light Bringer Angel on Earth so that he could reincarnate in this world and finish his unfinished work once and for all.</p>
-        </section></div>
-    <hr>
-        <section id="Plot Twist">
-            <div class="glass-panel" tabindex="0">
-            <h2> Plot Twist</h2>
-            <p> Not Designed Yet.</p>
-        </section></div>
-    <hr>
-        <section id="Characters">
-            <div class="glass-panel" tabindex="0">
-            <h2> Characters</h2>
-            <p> The main characters is The Light Bringer Angel- <i>Zephyr</i>, After Reincarnation- <i>Narusaki</i>. <br> I haven't designed others yet.</p>
-        </section></div>
-    <hr>
-        <section id="World">
-            <div class="glass-panel" tabindex="0">
-            <h2> World</h2>
-            <p> I Don't Know. Magic here is called Arts and there are essentially two types of energy in this world: Astral and Abyssal.</p>
-        </section></div>
-    <hr>
-        <section id="Pricing">
-            <div class="glass-panel" tabindex="0">
-            <h2> Pricing</h2>
-            Rs. 500/- no less. It will contain about 50,000 words so Rs.100/- will be charged for per 10,000 words.
-       <br>
-            <a href="#">Back To Top</a>
-        </section></div>
-    <hr>
-    <a class="glass-panel" href="https://editor.reedsy.com/s/cD90yKY/c/awJjpD0_sPjBS3J9/destiny" target="_blank"> Click here</a> to read <b>Tales of The Forgotten.</b>
-    <script>
-        const GlassCards= document.querySelectorAll(".glass-panel")
-        const FocusObserver= new IntersectionObserver(entries => {
-            if(entry.isIntersecting) {
-            entry.target.classList.add("in-view");
-         }   else{
-            entry.target.classList.remove("in-view");
-        }     
-     }, { threshold: 0.45,
-        rootMargin : "-15% 0px -15% 0px"
-     });
-        GlassCards.forEach(card=> FocusObserver.observe(card));
-        </script>
+<head>
+<link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+<link rel="icon" href="{{url_for('static', filename='crimsoncrescent.jpg')}}">
+<title> Tales Of The Forgotten</title>
+</head>
 
-    </body>
+<body>
+    <input type="checkbox" id="dark-mode" hidden>
+    <aside class="sidebar">
+        <a href="#Home" class="home-link"> ( about TOTF )</a><br>
+        <a href="#Plot" class="sidebar-link"> Plot</a>
+        <a href="#Plot Twist" class="sidebar-link"> Plot Twist</a>
+        <a href="#Characters" class="sidebar-link"> Characters</a>
+        <a href="#World" class="sidebar-link"> World</a>
+        <a href="#Pricing" class="sidebar-link"> Cost</a>
+        <label for="dark-mode" class="theme-btn"> Dark Mode</label>
+        <a href="https://editor.reedsy.com/s/cD90yKY/c/awJjpD0_sPjBS3J9/destiny" class="link" target="_blank"> Read </a>
+
+    </aside>
+    <main class="contention">
+        <section id="Pricing" class="view">
+            <h2>Cost</h2>
+            <div class="panel">
+                <p>Rs. 500/- no less. It will contain about 50,000 words so Rs.100/- will be charged for per 10,000
+                    words.</p>
+            </div>
+        </section>
+        <section id="World" class="view">
+            <h2> World</h2>
+            <div class="panel">
+                <p>In this world a battle took place called <i>The Great Battle of Columbica</i> in which angels, humans
+                    and demons fought,
+                    the leading angel and devil both died leaving only the humans remaining. After the death of Zephyr,
+                    abyssal arts started
+                    to influence this world whereas astral arts dissipated. Races here are elf, ice elf, beast, demon,
+                    devil, human, angel
+                    and god. </p>
+            </div>
+        </section>
+        <section id="Characters" class="view">
+            <h2> Characters</h2>
+            <div class="panel">
+                <p> The main characters is The Light Bringer Angel- <i>Zephyr</i>, After Reincarnation- <i>Narusaki</i>.
+                    <br> I haven't
+                    designed others yet.</p>
+            </div>
+        </section>
+        <section id="Plot Twist" class="view">
+            <h2> Plot Twist</h2>
+            <div class="panel">
+                <p> The plot twist is that when fighting a very powerful enemy Zephyr takes over him and eradicates the
+                    enemy revealing that
+                    a part of his soul was always inside the protagonist after that his soul dissipates leaving the
+                    protagonist with all his
+                    powers to fight off and defeat the reincarnation of Samael.</p>
+            </div>
+        </section>
+        <section id="Plot" class="view">
+            <h2> Plot </h2>
+            <div class="panel">
+                <p>The main plot is that over a thousand years ago, <i><u>The Great Battle of Columbica</u></i> ended
+                    with the death of
+                    both The Great Hero, light bringer angel, Zephyr and The Archdevil, Samael. After both of their
+                    deaths, they reincarnate
+                    in the Earth, the protagonist is a descendant of Zephyr. He was walking down a building under
+                    construction when some
+                    broken shards of glass fell over him from the 13th floor and he died. He reincarnated in this world.
+                    When he turned 15
+                    He attended the Imperial Academy of Columbica and joins The Paragon.</p>
+            </div>
+        </section>
+        <section id="Home" class="view view-default">
+            <h2> Tales Of The Forgotten</h2>
+            <div class="panel">
+                <p><b><i>Tales Of The Forgotten</i></b> is an <u>isekai light novel</u>. I, as its author, recommend you
+                    to read it as it
+                    is quite decent. It revolves around concepts of dual reincarnation, dark and divine, cults, hidden
+                    abilities, destiny
+                    and supreme deity. You can read it on Amazon, I will explain its plot, plot twist, world, main
+                    characters and power
+                    system scaling in this blog. <br></p>
+            </div>
+        </section>
+    </main>
+</body>
+
 </html>
