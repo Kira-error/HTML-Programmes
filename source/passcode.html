@@ -1,26 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-    <head>
-        <meta charset="UTF=8">
-        <meta content="width=device-width, initial scale=0.1">
-        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
-        <title> Tales Of The Forgotten</title>
-        <link rel="icon" href="{{ url_for('static', filename='crimsoncrest.jpg')}}" class=".crimson-crest-class">
-    </head>
-    <body class="center-screen">
-        <div class="glass-panel login-card">
-            <img src="{{ url_for('static', filename='crimsoncrest.jpg')}}" class="crimson-crest-class">
-            <h1>Tales Of The Forgotten</h1>
-            <p class="subtitle"> Enter Passcode to continue</p>
-            {% if error %}
-            <p style="color: red"> {{error}}</p>
-            {% endif %}
-            <form method="POST", action="/enter">
-                <input type="password" name="passcode" class="glass-input" placeholder="...." required>
-                <button type="submit" class="glass-btn"> Enter </button>
-            </form>
 
-        </div>
-        
-    </body>
+<head>
+    <title>Tales Of The Forgotten</title>
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            min-height: 100vh;
+        }
+
+        .glass-panel {
+            background: rgb(225, 225, 225);
+            color: black;
+            box-shadow: 0 18px 37px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(225, 125, 225, 0.5);
+            border-top: rgba(225, 125, 225, 0.8);
+            position: fixed;
+            z-index: 100;
+            left: 0;
+            top: 23%;
+            bottom: 4%;
+            max-width: 90vw;
+            min-width: 280px;
+            width: 28%;
+            border-radius: 24px;
+            padding: 3px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .icon {
+            border: 1px solid rgba(225, 125, 225, 0.5);
+            border-top: solid rgba(225, 125, 225, 0.8);
+            border-radius: 50%;
+           
+            object-fit: cover;
+            justify-content: center;
+            display: block;
+            margin: 0 auto;
+            position: static;
+            
+            margin-bottom: 16px;
+        }
+
+        .yvideo {
+            position: fixed;
+            z-index: 0;
+            right: 0;
+            bottom: 0;
+             top:11%;
+            width:75%;
+            height:85%;
+            object-fit: cover;
+        }
+
+        .front-panel {
+            background: rgb(225, 225, 225);
+            color: black;
+            box-shadow: 0 18px 37px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(225, 225, 225, 0.5);
+            border-top: rgba(225, 225, 225, 0.8);
+            position: fixed;
+            z-index: 100;
+            left: 0;
+            top: 0;
+            right: 0;
+            border-radius: 2px;
+            padding: 7px;
+        }
+
+        .subtitle {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .int {
+            background: rgba(88, 83, 83, 0.5);
+            border: 1px solid rgba(0, 0, 0, 0.5);
+            width: 180px;
+            max-width: 40wh;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            text-align: center;
+            letter-spacing: 4px;
+            font-size: 1rem;
+            padding: 14px 16px;
+            text-align: center;
+        }
+
+        .btn {
+            width: 100%;
+            background: rgba(225, 225, 225, 0.5);
+            border-radius: 6px;
+            border: 1px solid rgba(0, 0, 0, 0.5);
+            padding: 13px;
+            font-size: 1rem;
+            letter-spacing: 4px;
+        }
+    </style>
+    <link rel="icon" href="{{ url_for('static', filename='crimsoncrest.jpg')}}">
+</head>
+
+<body style="align-items: center;">
+    <video controls src="{{url_for('static', filename='video.mp4')}}" autoplay 
+        muted playsinline class="yvideo"></video>
+    <div class="front-panel">
+        <p>Welcome to Tales Of The Forgotten!</p>
+    </div>
+    <div class="glass-panel"> <img src="{{ url_for('static', filename='crimsoncrest.jpg')}}"
+            type="logo" class="icon"  height="15%"
+            width="15%">
+        <h1>Tales Of The Forgotten</h1>
+        <form method="POST" action="/enter">
+            {% if error %}
+            <p style="color:red;"> {{error}}</p>
+            {% endif %}
+        <p class="subtitle"> Enter Passcode To Continue:</p>
+        <input type="password" name="passcode" class="int" placeholder="...">
+        <button class="btn">Submit</button></form></div>
+</body>
+
 </html>
