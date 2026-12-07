@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta name="viewport" content="width=divice-width" initial-scale="1.0">
 <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
 <link rel="icon" href="{{url_for('static', filename='crimsoncrest.jpg')}}">
 <title> Tales Of The Forgotten</title>
@@ -8,8 +9,10 @@
 
 <body>
     <input type="checkbox" id="dark-mode" hidden>
+    <input type="checkbox" id="sidebar-toggle" class="toggle-checkbox">
     <aside class="sidebar">
-        <a href="#Home" class="home-link"> ( about TOTF )</a><br>
+        <div style="text-align: justify;">
+        <a href="#Home" class="home-link">( about TOTF )</a> <label for="sidebar-toggle" class="toggle-btn" style="text-align: end;">☰</label></div>
         <a href="#Plot" class="sidebar-link"> Plot</a>
         <a href="#Plot Twist" class="sidebar-link"> Plot Twist</a>
         <a href="#Characters" class="sidebar-link"> Characters</a>
