@@ -19,10 +19,5 @@
       "src": "/(.*)",
       "dest": "web.py"
     }
-  ],
-  "functions": {
-    "web.py": {
-      "excludeFiles": "static/**"
-    }
-  }
+  ]
 }
