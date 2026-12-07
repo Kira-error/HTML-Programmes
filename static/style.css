@@ -131,7 +131,8 @@ section{
     text-decoration: none;
     color: white;
 }
-.link.W{margin-top: auto;
+.linking{
+    margin-top: auto;
     padding: 10px 14px;
     border-radius: 24px;
     background: rgb(133, 38, 150);
