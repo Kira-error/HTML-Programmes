@@ -3,6 +3,7 @@
 
 <head>
     <title>Tales Of The Forgotten</title>
+    <meta name="viewport" content="width=device-width" initial-scale="1.0">
     <style>
         body {
             background-color: white;
@@ -114,6 +115,25 @@
             padding: 13px;
             font-size: 1rem;
             letter-spacing: 4px;
+        }
+        @media (max-width:780px) {
+            header, .front-panel, video{
+                display: none !important;
+            }
+            body{
+                min-height:100vh;
+                margin:0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background-color: white;
+            }
+            .glass-panel{
+                position:static;
+                width: 90%;
+                max-width: 360px;
+                margin:0 auto;
+            }
         }
     </style>
     <link rel="icon" href="{{ url_for('static', filename='crimsoncrest.jpg')}}">
