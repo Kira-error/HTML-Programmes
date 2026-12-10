@@ -100,24 +100,24 @@ section{
     font-weight: bold;
     cursor: pointer;
 }
-#dark-mode:checked ~ .sidebar{
+.sidebar.darkmode{
     background-color: black;
     color:whitesmoke;
 }
-#dark-mode:checked ~ .sidebar .home-link{
+.sidebar.darkmode .home-link{
     color:white;
 }
-#dark-mode:checked ~ .sidebar .sidebar-link ,
-#dark-mode:checked ~ .sidebar .theme-btn{
+.sidebar.darkmode .sidebar-link ,
+.sidebar.darkmode .theme-btn{
     background-color: dimgray ;
     color: white;
 }
-#dark-mode:checked ~ .contention{
+.contention.darkmode{
     background-color: rgb(21, 20, 20);
     color:whitesmoke;
     height: 100vh;
 }
-#dark-mode:checked ~ .contention .panel{
+.contention.darkmode .panel{
     background-color: rgb(50, 62, 62);
     color:aliceblue;
     border: gray;
@@ -163,32 +163,34 @@ section{
     cursor:pointer !important;
     flex-shrink: 0 !important;
     font-size:1rem;
+    outline: none;
+    border:none;
     opacity: 1 !important;
     transition: transform 0.3s ease;
 }
-.toggle-checkbox:checked ~ .sidebar{
+.sidebar.collapsed{
     width: 55px;
     padding: 10px 20px;
 }
 .toggle-checkbox:checked ~ .sidebar .toggle-btn{
     transform: translateX(-210px);
 }
-.toggle-checkbox:checked ~ .sidebar .home-link , 
-.toggle-checkbox:checked ~.sidebar .sidebar-link,
-.toggle-checkbox:checked ~.sidebar .theme-btn,
-.toggle-checkbox:checked ~ .sidebar .linking,
-.toggle-checkbox:checked ~ .sidebar .link{
+.sidebar.collapsed .home-link , 
+.sidebar.collapsed .sidebar-link,
+.sidebar.collapsed .theme-btn,
+.sidebar.collapsed .linking,
+.sidebar.collapsed .link{
     opacity:0 !important;
     transition: opacity 0.3s ease !important;
     pointer-events: none !important;
 }
 
 
-.toggle-checkbox:checked ~ .contention{
+.contention.collapsed{
     flex:1; 
     margin-left: 55px !important;
 }
 
-.class{
-    transform: translateX(30px);
+.sidebar.collapsed .toggle-btn{
+    transform: translateX(-210px);
 }
