@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta name="viewport" content="width=divice-width" initial-scale="1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
 <link rel="icon" href="{{url_for('static', filename='crimsoncrest.jpg')}}">
 <title> Tales Of The Forgotten</title>
@@ -10,15 +10,16 @@
 <body>
     <aside class="sidebar">
         <div style="text-align: justify;">
-        <a href="#Home" class="home-link">( about TOTF )</a> <label class="toggle-btn" style="text-align: end;">☰</label></div>
+        <a href="#Home" class="home-link">( about TOTF )</a> <button class="toggle-btn" style="text-align: end;">☰</button></div>
         <a href="#Plot" class="sidebar-link"> Plot</a>
         <a href="#Plot Twist" class="sidebar-link"> Plot Twist</a>
         <a href="#Characters" class="sidebar-link"> Characters</a>
         <a href="#World" class="sidebar-link"> World</a>
         <a href="#Pricing" class="sidebar-link"> Cost</a>
+        <div class="bottom"><hr class="rule">
         <label class="theme-btn"> Dark Mode</label>
-        <a href="https://editor.reedsy.com/s/cD90yKY/c/awJjpD0_sPjBS3J9/destiny" class="link" target="_blank"> Read </a>
-        <a href="/logout" class="linking"> Log Out </a>
+        <a href="https://editor.reedsy.com/s/tQScNVj/c/awJjpD0_sPjBS3J9/a-dream-of-the-tragedy" class="link" target="_blank"> Read </a>
+        <a href="/logout" class="linking"> Log Out </a></div>
 
     </aside>
     <main class="contention">
@@ -90,19 +91,42 @@
         const togglebtn = document.querySelector(".toggle-btn");
         const sidebar = document.querySelector(".sidebar");
         const contention = document.querySelector(".contention");
-        
+        const theme = document.querySelector(".theme-btn");
+        const cidebar = document.querySelector(".sidebar");
+        const content = document.querySelector(".contention");
+        const body = document.querySelector("body")
+        const rule = document.querySelector(".rule");
+        const linking = document.querySelector(".linking");
+        const link = document.querySelector(".link");
+        const homeLink = document.querySelector(".home-link");
+        const sidebarLinks = document.querySelectorAll(".sidebar-link");
+        linking.addEventListener('click', function() {
+            sidebar.classList.toggle("collapsed");
+            contention.classList.toggle("collapsed");
+            rule.classList.toggle("collapsed");
+        });
+        homeLink.addEventListener('click', function() {
+            sidebar.classList.toggle("collapsed");
+            contention.classList.toggle("collapsed");
+            rule.classList.toggle("collapsed");
+        });
+        sidebarLinks.forEach((link) => {
+            link.addEventListener('click', function() {
+                sidebar.classList.toggle("collapsed");
+                contention.classList.toggle("collapsed");
+                rule.classList.toggle("collapsed");
+            });
+        });
         togglebtn.addEventListener ('click', function() {
             sidebar.classList.toggle("collapsed");
             contention.classList.toggle("collapsed");
+            rule.classList.toggle("collapsed");
         });
-        </script>
-        <script>
-            const theme = document.querySelector(".theme-btn");
-            const cidebar =  document.querySelector(".sidebar");
-            const content = document.querySelector(".contention");
-            theme.addEventListener('click', function() {
-                cidebar.classList.toggle("darkmode");
-                content.classList.toggle("darkmode");
+        theme.addEventListener('click', function() {
+            cidebar.classList.toggle("darkmode");
+            content.classList.toggle("darkmode");
+            body.classList.toggle("darkmode");
+            togglebtn.classList.toggle("darkmode");
             });
            </script>
 </body>
