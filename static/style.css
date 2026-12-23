@@ -106,6 +106,8 @@ body{
     text-align: center;
     font-weight: bold;
     cursor: pointer;
+    border: none;
+    border-top: 1px solid rgba(225,225,225,0.6);
 }
 .toggle-btn.darkmode{
     background-color: dimgray;
@@ -165,7 +167,7 @@ body{
  }
 .toggle-btn{
     top:0;
-    left: 240px;
+    left: 230px;
     position: fixed;
     padding: 2px 3px;
     border-radius:9px;
@@ -182,7 +184,7 @@ body{
     transition: transform 0.3s ease;
 }
 .sidebar.collapsed{
-    width: 55px;
+    width: 40px;
     padding: 10px 20px;
 }
 .sidebar.collapsed .home-link , 
@@ -224,7 +226,7 @@ body.darkmode{
     width:100%; opacity:1 !important;
 }
 .sidebar.collapsed{
-    width: 55px;
+    width: 40px;
     padding: 10px 20px;
 }
 .sidebar.collapsed .home-link , 
@@ -251,7 +253,7 @@ body.darkmode{
 }}
 @media screen and (max-width:780px){
 .sidebar{
-    width: 55px;
+    width: 20px;
     padding: 10px 20px;
 }
 .home-link , 
@@ -270,7 +272,7 @@ body.darkmode{
 }
 
 .toggle-btn{
-    transform: translateX(-210px);
+    transform: translateX(-220px);
 }
 *{
     box-sizing: border-box;
