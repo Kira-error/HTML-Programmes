@@ -120,28 +120,34 @@
             header, .front-panel, video{
                 display: none !important;
             }
+            html, body{
+                margin:0;
+                overflow:hidden;}
             body{
             background-image: url("/static/image.jpg");
             background-size:cover;
             background-repeat: no-repeat;
             background-position:center;
             background-attachment: fixed;
-            margin:0;
+            margin:0 auto;
             overflow:hidden;
             opacity:0.5;
-            height:100vh;
-            width:100vw;
+            height:100dvh;
+            width:100dvw;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            display: flex;
+            flex-direction: column;
             }   
             
             .glass-panel{
-                position:static;
-                width: 90%;
+                position: static;
+                width: 85%;
                 max-width: 360px;
-                top:30px;
-                bottom: 100px;
-                right:10px;
-                position: fixed;
-                left:14px;
+                padding: 10px 15px;
+                margin: 0 auto !important;
+
 
                 }
             .icon{
